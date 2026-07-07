@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #0C1013;
+}
+
+* { box-sizing: border-box; }
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 18% 12%, rgba(102, 241, 194, .14), transparent 28%),
+    radial-gradient(circle at 78% 4%, rgba(168, 255, 226, .07), transparent 24%),
+    #0C1013;
+  color: #FFFFFF;
+  font-family: Inter, ui-sans-serif, system-ui;
+}
+
+button, input { font: inherit; }
+
+img,
+video,
+canvas,
+svg {
+  max-width: 100%;
+}
+
+main,
+header,
+footer {
+  max-width: 100%;
+}
+
+button {
+  transition: transform .2s ease, border-color .2s ease, background .2s ease, box-shadow .2s ease, color .2s ease, opacity .2s ease;
+}
+
+button:hover { box-shadow: 0 0 24px rgba(102, 241, 194, .16); }
+
+.glass {
+  background: rgba(26, 33, 39, .74);
+  border: 1px solid rgba(168, 255, 226, .09);
+  backdrop-filter: blur(18px);
+}
+
+.card-hover {
+  transition: transform .22s ease, border-color .22s ease, background .22s ease, box-shadow .22s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  border-color: rgba(102, 241, 194, .42);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, .28), 0 0 26px rgba(102, 241, 194, .12);
+}
+
+.range {
+  min-width: 0;
+  accent-color: #66F1C2;
+}
+
+.light {
+  background: #F5FAF8;
+  color: #101417;
+}
+
+.light .bg-harmony-bg { background-color: #F5FAF8 !important; }
+.light .bg-harmony-panel { background-color: #EAF2EF !important; }
+.light .bg-harmony-card { background-color: #FFFFFF !important; }
+.light .text-white { color: #101417 !important; }
+.light .text-harmony-muted { color: #53616A !important; }
+.light .border-harmony-border { border-color: #D7E4DF !important; }
+.light .glass {
+  background: rgba(255, 255, 255, .78);
+  border-color: rgba(83, 97, 106, .18);
+}
+
+.car-mode {
+  font-size: 18px;
+}
+
+.car-mode button {
+  min-height: 56px;
+}
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #0C1013; }
+::-webkit-scrollbar-thumb { background: #2C353C; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #48D8AF; }

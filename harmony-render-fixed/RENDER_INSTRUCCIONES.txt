@@ -1,0 +1,21 @@
+HARMONY - Render
+
+Si te aparece Not Found, revisa estas dos cosas:
+
+1. Debe ser Web Service, no Static Site.
+2. Usa exactamente:
+
+Build Command:
+corepack enable && pnpm install --frozen-lockfile && pnpm run build
+
+Start Command:
+pnpm start
+
+Node:
+22
+
+Tambien puedes usar el render.yaml incluido.
+
+Spotify:
+Agrega la URL publica de Render en Spotify Developers como Redirect URI:
+https://TU-APP.onrender.com/
